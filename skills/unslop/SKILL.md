@@ -25,3 +25,4 @@ Edit text to remove AI patterns and sound more human.
 2. **Plain language.** "use" instead of "utilize". Avoid synonyms if a simpler, clearer word is available.
 3. **Not just X, but Y.** State the point directly instead.
 4. **"Holds" overuse.** Use "contains", "has", or "owns" instead. "Uses" works in some contexts.
+5. **"Given none".** For optional values, say what it "defaults to" instead. Write "Defaults to 30 seconds", not "Given none, uses 30 seconds".
